@@ -1,0 +1,78 @@
+#hoa {
+    font-family: cursive;
+    color: rgb(253, 156, 38);
+    text-align: center;
+}
+
+#main {
+    margin-left: 33%;
+    
+}
+
+
+.div1 {
+    height: fit-content;
+    width: 500px;
+    /* border: 2px solid rgb(121, 120, 120); */
+    border-radius: 10px;
+    font-size: 20px;
+    align-items: center;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+
+
+
+
+
+
+.divs {
+     height: 230px;
+    width: 500px;
+    /* border: 2px solid rgb(121, 120, 120); */
+    border-radius: 10px;
+    font-size: 20px;
+    margin-top: 70px;
+   
+}
+
+.divs>button>img {
+      height: 30px;
+    width: 30px;
+    border-radius: 50px;
+    margin-top: 5px;
+}
+
+#side {
+    margin-left: 95px;
+}
+#side2 {
+    margin-left: 160px;
+}
+
+
+.divs>button {
+    border: none;
+ background-color: none;
+ border-radius: 20px;
+ margin-left: 95px;
+}
+
+
+
+.div1>button>img {
+    height: 30px;
+    width: 30px;
+    border-radius: 50px;
+    margin-top: 5px;
+}
+
+.div1>button  {
+border: none;
+ background-color: none;
+ border-radius: 20px;
+}
